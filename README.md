@@ -2,7 +2,7 @@
 
 A fast, dependency-free portfolio for **Ali Abbas Qureshi**, Senior Oracle ERP Developer and Techno-Functional Consultant. Built with semantic HTML, hand-written CSS, and vanilla JavaScript. No frameworks, no build step, no CDN requests.
 
-**Live target:** `https://codewithalidev.github.io/`
+**Live target:** `https://codewithalidev-alt.github.io/codewithalidev.github.io/`
 
 ## Highlights
 
@@ -61,7 +61,7 @@ The `.nojekyll` file is included so files and folders beginning with underscores
 
 ### If the site moves to a different URL
 
-The canonical URL, Open Graph URLs, JSON-LD URL, `sitemap.xml`, and `robots.txt` currently assume `https://codewithalidev.github.io/`. If you deploy to a different repository or custom domain, update those URLs so search engines and social previews point to the right place.
+The canonical URL, Open Graph URLs, JSON-LD URL, `sitemap.xml`, and `robots.txt` currently assume `https://codewithalidev-alt.github.io/codewithalidev.github.io/`. If you deploy to a different repository or custom domain, update those URLs so search engines and social previews point to the right place.
 
 ## Content notes
 

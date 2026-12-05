@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://codewithalidev.github.io/sitemap.xml
+Sitemap: https://codewithalidev-alt.github.io/codewithalidev.github.io/sitemap.xml
